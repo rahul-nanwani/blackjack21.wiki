@@ -3,27 +3,27 @@
 A complete package for blackjack, with max 5 players on a table, double down, and split features too.
 ***
 
-##### Installation:
+## Installation:
 
-###### Install Basic
+### Install Basic
 
 ```pycon
 pip install blackjack21
 ```
 
-###### Upgrade
+### Upgrade
 
 ```pycon
 pip install --upgrade blackjack21
 ```
 
-###### Install specific version
+### Install specific version
 
 ```pycon
 pip install blackjack21==0.0.1
 ```
 
-##### Usage:
+## Usage:
 
 ```py
 from blackjack21 import Table
