@@ -1,4 +1,7 @@
-# blackjack21
+# blackjack21  
 
-A complete package for blackjack, with max 5 players on a table, double down, and split features too.
-***
+## Features:  
+
+- Create Tables.  
+- Max. 5 players per table.  
+- Hit, Stand, Double Down, Split.  
