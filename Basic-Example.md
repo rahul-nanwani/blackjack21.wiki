@@ -1,5 +1,3 @@
-# Basic Example:
-
 ```py
 from blackjack21 import Table
 
