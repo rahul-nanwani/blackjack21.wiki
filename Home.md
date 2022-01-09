@@ -11,3 +11,9 @@
 - [Installation](https://github.com/rahul-nanwani/blackjack21/wiki/Installation)  
 - [Basic Example](https://github.com/rahul-nanwani/blackjack21/wiki/Basic-Example)  
 - [Advanced Example](https://github.com/rahul-nanwani/blackjack21/wiki/Advanced-Example)  
+- [Classes](https://github.com/rahul-nanwani/blackjack21/wiki/Classes)  
+  - [Table](https://github.com/rahul-nanwani/blackjack21/wiki/Classes#table)  
+  - Player
+  - PlayerSuper
+  - Dealer
+  - Card
