@@ -10,8 +10,8 @@ pip install blackjack21
 pip install --upgrade blackjack21
 ```
 
-# Install specific version
+# Install a specific version
 
 ```bash
-pip install blackjack21==0.0.1
+pip install blackjack21==1.0.0
 ```
