@@ -1,5 +1,7 @@
 # blackjack21  
 
+A complete package for creating a multiplayer blackjack table.  
+
 ## Features:  
 
 - Create Tables.  
