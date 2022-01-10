@@ -1,17 +1,17 @@
 # Install Basic
 
-```pycon
+```bash
 pip install blackjack21
 ```
 
 # Upgrade
 
-```pycon
+```bash
 pip install --upgrade blackjack21
 ```
 
 # Install specific version
 
-```pycon
+```bash
 pip install blackjack21==0.0.1
 ```
