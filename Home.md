@@ -2,7 +2,7 @@
 
 A complete package for creating a multiplayer blackjack table.  
 
-## Features:  
+## Features  
 
 - Create Tables.  
 - Max. 5 players per table.  
