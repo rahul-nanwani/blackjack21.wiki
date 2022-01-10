@@ -15,4 +15,24 @@ Table(players, dealer, suits, ranks)
 
 - **players**: A tuple of PlayerSuper objects
 - **dealer**: Dealer object
-- **deck**: A list of Card objects
+- **deck**: A list of Card objects in the deck
+
+# Player  
+
+This object will be created from the method split() from the PlayerSuper object.  
+
+## Attributes:  
+
+- **name**: Player name string  
+- **hand**: A list of Card objects in the player's hand  
+- **total**: Sum of the card values in the hand  
+- **bet**: Bet placed by the player  
+- **bust**: A bool if the player's hand total is more than 21  
+- **stand**: A bool if the player has called for no further dealing of cards for the current round  
+
+## Methods:  
+
+- **play_hit()**: This will deal an extra card to the player, returns the Card object for the card dealt  
+- **play_stand()**: This will stop further dealing of any cards to the player for the current round, returns a bool  
+- **get_result()**: This method can be used only after all the players and the dealer has finished playing their hands for the round (i.e., either played stand or got busted)  
+
