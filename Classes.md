@@ -31,6 +31,15 @@ This object will be created from the method split() from the Player object.
 - **bust**: A bool if the player's hand total is more than 21  
 - **stand**: A bool if the player has called for no further dealing of cards for the current round  
 - **result**: Check the key for this below  
+```txt
+-2: Player busts
+-1: Player has less than the dealer
+0: Player has the same total as the dealer and both are not bust
+1: Player has 21 (aka. blackjack)
+2: Player has greater total than the dealer
+3: The dealer is bust
+None: player or dealer has not finished playing their hand yet
+```
 
 ## Methods:  
 
@@ -52,6 +61,15 @@ A tuple of these objects will be created on creating a Table object.
 - **stand**: A bool if the player has called for no further dealing of cards for the current round  
 - **split**: A Player object if method split() is used, else False
 - **result**: Check the key for this below  
+```txt
+-2: Player busts
+-1: Player has less than the dealer
+0: Player has the same total as the dealer and both are not bust
+1: Player has 21 (aka. blackjack)
+2: Player has greater total than the dealer
+3: The dealer is bust
+None: player or dealer has not finished playing their hand yet
+```
 
 ## Methods:  
 
