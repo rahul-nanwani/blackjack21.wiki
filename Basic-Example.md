@@ -28,7 +28,7 @@ def show_result(table):
         if result > 0:
             print(f"{player.name} wins ${player.bet} ({player.total})")
         elif result == 0:
-            print(f"Hand tied ({player.total})")
+            print(f"{player.name}, hand tied ({player.total})")
         else:
             print(f"{player.name} loses ${player.bet} ({player.total})")
 
