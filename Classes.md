@@ -77,7 +77,15 @@ This object will be created by creating a Table object.
 
 ## Methods:
 
-- **play_hit()**: This will deal an extra card to the dealer, returns the Card object for the card dealt (This method is not supposed to be used)  
 - **deal_cards()**: This method will deal two cards to each hand and self(the dealer's total will be considered only for the first card), returns a bool for successful dealing of cards to each hand  
 - **play_dealer()**: Use this method after all players have finished playing their hand, only after this method the players will be able to use the get_result() method, returns None  
 
+
+# Card  
+
+A list of these objects will be created under the list deck attribute of the Table object.  
+
+## Attributes:  
+
+- **suit**: Suit of the card as a string  
+- **rank**: Rank of the card as a string  
