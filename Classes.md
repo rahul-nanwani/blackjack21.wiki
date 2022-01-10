@@ -17,6 +17,7 @@ Table(players, dealer, suits, ranks)
 - **dealer**: Dealer object
 - **deck**: A list of Card objects in the deck
 
+
 # Player  
 
 This object will be created from the method split() from the PlayerSuper object.  
@@ -35,6 +36,7 @@ This object will be created from the method split() from the PlayerSuper object.
 - **play_hit()**: This will deal an extra card to the player, returns the Card object for the card dealt  
 - **play_stand()**: This will stop further dealing of any cards to the player for the current round, returns a bool  
 - **get_result()**: This method can be used only after all the players and the dealer has finished playing their hands for the round (i.e., either played stand or got busted)  
+
 
 # PlayerSuper  
 
@@ -59,4 +61,23 @@ A tuple of these objects will be created on creating a Table object.
 - **can_split()**: Returns a bool if the player can play split  
 - **play_double_down()**: Double the bet in exchange for just one hit, returns the Card object for the card dealt  
 - **play_split()**: The pair will split into two hands, keeping the bet the same on both hands. If the player bets 100 initially, so after playing split the player will have placed 100 on the first hand, and 100 more on the second hand. Returns the Player object  
+
+
+# Dealer  
+
+This object will be created by creating a Table object.  
+
+## Attributes:  
+
+- **name**: Dealer name string  
+- **hand**: A list of Card objects in the dealer's hand  
+- **total**: Sum of the card values in the hand  
+- **bust**: A bool if the dealer has a total of more than 21  
+- **stand**: A bool if the dealer has a total of more than 17  
+
+## Methods:
+
+- **play_hit()**: This will deal an extra card to the dealer, returns the Card object for the card dealt (This method is not supposed to be used)  
+- **deal_cards()**: This method will deal two cards to each hand and self(the dealer's total will be considered only for the first card), returns a bool for successful dealing of cards to each hand  
+- **play_dealer()**: Use this method after all players have finished playing their hand, only after this method the players will be able to use the get_result() method, returns None  
 
