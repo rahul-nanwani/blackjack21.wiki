@@ -1,4 +1,4 @@
-# blackjack21  
+# blackjack21 1.1.0  
 
 A complete package for creating a multiplayer blackjack table.  
 
