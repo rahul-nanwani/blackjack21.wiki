@@ -53,7 +53,7 @@ def print_player_result(player):
     elif result in [1, 2]:
         print(f"{player.name} wins ${player.bet} ({player.total})")
     elif result == 0:
-        print(f"Hand tied ({player.total})")
+        print(f"{player.name}, hand tied ({player.total})")
     elif result == -1:
         print(f"{player.name} loses ${player.bet} ({player.total})")
     else:
