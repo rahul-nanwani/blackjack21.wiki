@@ -1,5 +1,5 @@
 ```py
-from src.blackjack21 import Table
+from blackjack21 import Table
 
 
 def print_cards(player):
