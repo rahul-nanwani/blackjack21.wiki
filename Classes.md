@@ -13,14 +13,14 @@ Table(players, dealer, suits, ranks)
 
 ## Attributes:  
 
-- **players**: A tuple of PlayerSuper objects
+- **players**: A tuple of Player objects
 - **dealer**: Dealer object
 - **deck**: A list of Card objects in the deck
 
 
-# Player  
+# PlayerBase  
 
-This object will be created from the method split() from the PlayerSuper object.  
+This object will be created from the method split() from the Player object.  
 
 ## Attributes:  
 
@@ -30,15 +30,15 @@ This object will be created from the method split() from the PlayerSuper object.
 - **bet**: Bet placed by the player  
 - **bust**: A bool if the player's hand total is more than 21  
 - **stand**: A bool if the player has called for no further dealing of cards for the current round  
+- **result**: Check the key for this below  
 
 ## Methods:  
 
 - **play_hit()**: This will deal an extra card to the player, returns the Card object for the card dealt  
 - **play_stand()**: This will stop further dealing of any cards to the player for the current round, returns a bool  
-- **get_result()**: This method can be used only after all the players and the dealer has finished playing their hands for the round (i.e., either played stand or got busted)  
 
 
-# PlayerSuper  
+# Player  
 
 A tuple of these objects will be created on creating a Table object.  
 
@@ -51,12 +51,12 @@ A tuple of these objects will be created on creating a Table object.
 - **bust**: A bool if the player's hand total is more than 21  
 - **stand**: A bool if the player has called for no further dealing of cards for the current round  
 - **split**: A Player object if method split() is used, else False
+- **result**: Check the key for this below  
 
 ## Methods:  
 
 - **play_hit()**: This will deal an extra card to the player, returns the Card object for the card dealt  
 - **play_stand()**: This will stop further dealing of any cards to the player for the current round, returns a bool  
-- **get_result()**: This method can be used only after all the players and the dealer has finished playing their hands for the round (i.e., either played stand or got busted)  
 - **can_double_down()**: Returns a bool if the player can play double down  
 - **can_split()**: Returns a bool if the player can play split  
 - **play_double_down()**: Double the bet in exchange for just one hit, returns the Card object for the card dealt  
@@ -78,7 +78,7 @@ This object will be created by creating a Table object.
 ## Methods:
 
 - **deal_cards()**: This method will deal two cards to each hand and self(the dealer's total will be considered only for the first card), returns a bool for successful dealing of cards to each hand  
-- **play_dealer()**: Use this method after all players have finished playing their hand, only after this method the players will be able to use the get_result() method, returns None  
+- **play_dealer()**: Use this method after all players have finished playing their hand, returns None  
 
 
 # Card  
