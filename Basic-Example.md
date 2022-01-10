@@ -1,5 +1,5 @@
 ```py
-from blackjack21 import Table
+from src.blackjack21 import Table
 
 
 def print_cards(player):
@@ -24,18 +24,18 @@ def show_result(table):
     print_cards(table.dealer)
     print(f"\nDealer has {table.dealer.total}")
     for player in table.players:
-        result = player.get_result()
+        result = player.result
         if result > 0:
             print(f"{player.name} wins ${player.bet} ({player.total})")
         elif result == 0:
-            print(f"{player.name}, hand tied ({player.total})")
+            print(f"Hand tied ({player.total})")
         else:
             print(f"{player.name} loses ${player.bet} ({player.total})")
 
 
 def main():
     a = ("Charlotte", 100)
-    players = (a,)
+    players = (a, )
 
     table = Table(players)
     table.dealer.deal_cards()
