@@ -19,3 +19,5 @@ A complete package for creating a multiplayer blackjack table.
   - [Player](https://github.com/rahul-nanwani/blackjack21/wiki/Classes#player)  
   - [Dealer](https://github.com/rahul-nanwani/blackjack21/wiki/Classes#dealer)  
   - [Card](https://github.com/rahul-nanwani/blackjack21/wiki/Classes#card)  
+- Previous Versions  
+  - [1.0.x](https://github.com/rahul-nanwani/blackjack21/wiki/1.0.x)  
