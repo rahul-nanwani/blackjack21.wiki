@@ -59,7 +59,7 @@ A tuple of these objects will be created on creating a Table object.
 - **bet**: Bet placed by the player  
 - **bust**: A bool if the player's hand total is more than 21  
 - **stand**: A bool if the player has called for no further dealing of cards for the current round  
-- **split**: A Player object if method split() is used, else False
+- **split**: A PlayerBase object if method split() is used, else False
 - **result**: Check the key for this below  
 ```txt
 -2: Player busts
@@ -78,7 +78,7 @@ None: player or dealer has not finished playing their hand yet
 - **can_double_down()**: Returns a bool if the player can play double down  
 - **can_split()**: Returns a bool if the player can play split  
 - **play_double_down()**: Double the bet in exchange for just one hit, returns the Card object for the card dealt  
-- **play_split()**: The pair will split into two hands, keeping the bet the same on both hands. If the player bets 100 initially, so after playing split the player will have placed 100 on the first hand, and 100 more on the second hand. Returns the Player object  
+- **play_split()**: The pair will split into two hands, keeping the bet the same on both hands. If the player bets 100 initially, so after playing split the player will have placed 100 on the first hand, and 100 more on the second hand. Returns the PlayerBase object  
 
 
 # Dealer  
