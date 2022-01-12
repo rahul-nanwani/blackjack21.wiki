@@ -38,7 +38,6 @@ def main():
     players = (a, )
 
     table = Table(players)
-    table.dealer.deal_cards()
 
     for player in table.players:
         play_round(player)
