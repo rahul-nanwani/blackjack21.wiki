@@ -1,20 +1,21 @@
 # Table  
 
 ```py
-Table(players, dealer, suits, ranks)
+Table(players, dealer, auto_deal, suits, ranks)
 
 ```
 
 ## Arguments:
 - **players**: A tuple of player tuples, where a player tuple is as `(name: str, bet: int)` (Min. 1 player, Max. 5 players)
 - **dealer**: Name of the dealer as a string (Default: "Dealer")
+- **auto_deal**: Change this to False only if you want to create your own dealing method (default: True)
 - **suits**: A tuple of 4 suits (Default: ("Hearts", "Diamonds", "Spades", "Clubs"))
 - **ranks**: A tuple of 13 ranks ace to king (Default: ("A", "2", "3", "4", "5", "6", "7", "8", "9", "10", "J", "Q", "K"))
 
 ## Attributes:  
 
-- **players**: A tuple of Player objects
-- **dealer**: Dealer object
+- **players**: A tuple of Player objects  
+- **dealer**: Dealer class
 - **deck**: A list of Card objects in the deck
 
 
@@ -43,13 +44,13 @@ None: player or dealer has not finished playing their hand yet
 
 ## Methods:  
 
-- **play_hit()**: This will deal an extra card to the player, returns the Card object for the card dealt  
+- **play_hit()**: This will deal an extra card to the player, returns the Card objects for the card dealt  
 - **play_stand()**: This will stop further dealing of any cards to the player for the current round, returns a bool  
 
 
 # Player  
 
-A tuple of these objects will be created on creating a Table object.  
+A tuple of these objects will be created on creating the Table object.  
 
 ## Attributes:  
 
@@ -59,6 +60,8 @@ A tuple of these objects will be created on creating a Table object.
 - **bet**: Bet placed by the player  
 - **bust**: A bool if the player's hand total is more than 21  
 - **stand**: A bool if the player has called for no further dealing of cards for the current round  
+- **can_double_down**: a bool if the player can play double down  
+- **can_split**: a bool if the player can play split  
 - **split**: A PlayerBase object if method split() is used, else False
 - **result**: Check the key for this below  
 ```txt
@@ -75,8 +78,6 @@ None: player or dealer has not finished playing their hand yet
 
 - **play_hit()**: This will deal an extra card to the player, returns the Card object for the card dealt  
 - **play_stand()**: This will stop further dealing of any cards to the player for the current round, returns a bool  
-- **can_double_down()**: Returns a bool if the player can play double down  
-- **can_split()**: Returns a bool if the player can play split  
 - **play_double_down()**: Double the bet in exchange for just one hit, returns the Card object for the card dealt  
 - **play_split()**: The pair will split into two hands, keeping the bet the same on both hands. If the player bets 100 initially, so after playing split the player will have placed 100 on the first hand, and 100 more on the second hand. Returns the PlayerBase object  
 
@@ -95,13 +96,12 @@ This object will be created by creating a Table object.
 
 ## Methods:
 
-- **deal_cards()**: This method will deal two cards to each hand and self(the dealer's total will be considered only for the first card), returns a bool for successful dealing of cards to each hand  
-- **play_dealer()**: Use this method after all players have finished playing their hand, returns None  
+- **play_dealer()**: Use this method after all players have finished playing their hand, returns a bool  
 
 
 # Card  
 
-A list of these objects will be created under the list deck attribute of the Table object.  
+A list of these objects will be created under the list deck attribute of the Table objects.  
 
 ## Attributes:  
 
