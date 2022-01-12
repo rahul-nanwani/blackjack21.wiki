@@ -22,7 +22,7 @@ def play_hit_or_stand(player):
 def play_round(player):
     print_cards(player)
 
-    if player.can_split():
+    if player.can_split:
         action = int(input("\nHit(1), Stand(2), Double down(3), Split(4): "))
     else:
         action = int(input("\nHit(1), Stand(2), Double down(3): "))
@@ -35,7 +35,7 @@ def play_round(player):
     elif action == 3:
         player.play_double_down()
         print_cards(player)
-    elif action == 4 and player.can_split():
+    elif action == 4 and player.can_split:
         player.play_split()
         print_cards(player)
 
@@ -75,7 +75,6 @@ def main():
     players = (a, b)
 
     table = Table(players)
-    table.dealer.deal_cards()
 
     for player in table.players:
         play_round(player)
