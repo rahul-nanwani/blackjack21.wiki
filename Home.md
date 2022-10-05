@@ -22,3 +22,4 @@ A complete package for creating a multiplayer blackjack table.
 - Previous Versions  
   - [1.0.x](https://github.com/rahul-nanwani/blackjack21/wiki/1.0.x)  
   - [1.1.x](https://github.com/rahul-nanwani/blackjack21/wiki/1.1.x)  
+  - [1.2.x](https://github.com/rahul-nanwani/blackjack21/wiki/1.2.x)  
