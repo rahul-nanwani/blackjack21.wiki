@@ -23,3 +23,11 @@ A complete package for creating a multiplayer blackjack table.
   - [1.0.x](https://github.com/rahul-nanwani/blackjack21/wiki/1.0.x)  
   - [1.1.x](https://github.com/rahul-nanwani/blackjack21/wiki/1.1.x)  
   - [1.2.x](https://github.com/rahul-nanwani/blackjack21/wiki/1.2.x)  
+
+## Notes
+It is recommended to switch to v2.0.0 which is a stable version and unlikely to be impacted by any compatibility issues 
+What has changed and what is impacted?  
+- Table now uses keyword arguments check [Table](https://github.com/rahul-nanwani/blackjack21/wiki/Classes#table) for more details  
+- Added examples dir  
+- Examples include displaying the dealer's first card  
+- Previous versions had bad naming with respect to the changes  
