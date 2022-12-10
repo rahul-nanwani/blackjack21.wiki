@@ -1,1 +1,1 @@
-blackjack21 v2.0.0
+blackjack21 v2.0.1 (v3.0.0 docs coming soon)
