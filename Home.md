@@ -1,6 +1,7 @@
 # blackjack21  
 
 A complete package for creating a multiplayer blackjack table.  
+NOTE: Use http://blackjack21.rtfd.io/ documentation for blackjack21>=3.0.0
 
 ## Features  
 
